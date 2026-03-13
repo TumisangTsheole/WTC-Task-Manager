@@ -1,5 +1,5 @@
 // src/main/java/taskmanager/model/TaskPriority.java
-package taskmanager.model;
+package za.co.wethinkcode.taskmanager.model;
 
 public enum TaskPriority {
     LOW(1),

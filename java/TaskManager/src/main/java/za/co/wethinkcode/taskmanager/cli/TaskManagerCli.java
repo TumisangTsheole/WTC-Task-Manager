@@ -1,11 +1,9 @@
 // src/main/java/taskmanager/cli/TaskManagerCli.java
-package taskmanager.cli;
+package za.co.wethinkcode.taskmanager.cli;
 
 import org.apache.commons.cli.*;
-import taskmanager.app.TaskManager;
-import taskmanager.model.Task;
-import taskmanager.model.TaskPriority;
-import taskmanager.model.TaskStatus;
+import za.co.wethinkcode.taskmanager.app.TaskManager;
+import za.co.wethinkcode.taskmanager.model.Task;
 
 import java.time.format.DateTimeFormatter;
 import java.util.Arrays;

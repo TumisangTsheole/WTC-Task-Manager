@@ -1,5 +1,5 @@
 // src/main/java/taskmanager/model/TaskStatus.java
-package taskmanager.model;
+package za.co.wethinkcode.taskmanager.model;
 
 public enum TaskStatus {
     TODO("todo"),

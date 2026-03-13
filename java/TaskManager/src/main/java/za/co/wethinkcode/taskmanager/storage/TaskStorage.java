@@ -1,10 +1,10 @@
 // src/main/java/taskmanager/storage/TaskStorage.java
-package taskmanager.storage;
+package za.co.wethinkcode.taskmanager.storage;
 
 import com.google.gson.*;
-import taskmanager.model.Task;
-import taskmanager.model.TaskPriority;
-import taskmanager.model.TaskStatus;
+import za.co.wethinkcode.taskmanager.model.Task;
+import za.co.wethinkcode.taskmanager.model.TaskPriority;
+import za.co.wethinkcode.taskmanager.model.TaskStatus;
 
 import java.io.File;
 import java.io.FileReader;

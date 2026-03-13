@@ -1,5 +1,4 @@
-// src/main/java/taskmanager/model/Task.java
-package taskmanager.model;
+package za.co.wethinkcode.taskmanager.model;
 
 import java.time.LocalDateTime;
 import java.util.ArrayList;
@@ -7,6 +6,7 @@ import java.util.List;
 import java.util.UUID;
 
 public class Task {
+
     private String id;
     private String title;
     private String description;
@@ -18,7 +18,13 @@ public class Task {
     private LocalDateTime completedAt;
     private List<String> tags;
 
-    public Task(String title, String description, TaskPriority priority, LocalDateTime dueDate, List<String> tags) {
+    public Task(
+        String title,
+        String description,
+        TaskPriority priority,
+        LocalDateTime dueDate,
+        List<String> tags
+    ) {
         this.id = UUID.randomUUID().toString();
         this.title = title;
         this.description = description;
@@ -153,7 +159,10 @@ public class Task {
         if (this.dueDate == null) {
             return false;
         }
-        return this.dueDate.isBefore(LocalDateTime.now()) && this.status != TaskStatus.DONE;
+        return (
+            this.dueDate.isBefore(LocalDateTime.now()) &&
+            this.status != TaskStatus.DONE
+        );
     }
 
     public void addTag(String tag) {
